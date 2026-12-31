@@ -1,0 +1,34 @@
+:root {
+  /* 색 */
+  --color-primary: #00c471;
+  --color-primary-light: #e5f9f1;
+  --color-primary-text: #00894f; /* 연한 바탕 위 초록 글자 */
+
+  --color-bg: #f8f9fa;
+  --color-card: #ffffff;
+  --color-gray: #f1f3f5;
+
+  --color-text: #212529;
+  --color-text-sub: #495057;
+  --color-text-muted: #868e96;
+
+  --color-line: #e9ecef;
+
+  /* 글꼴 */
+  --font-body: 'Noto Sans KR', sans-serif;
+  --font-logo: 'Nunito', sans-serif; /* 800 */
+  --font-code: 'Roboto Mono', monospace; /* 700 */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-card);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
