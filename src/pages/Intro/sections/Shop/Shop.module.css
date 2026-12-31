@@ -59,4 +59,146 @@
   display: block;
   width: 48px;
   height: 48px;
+  animation: 6s step-end infinite;
+}
+
+/* 0.3초에 5개가 모두 사라지고, 0.8초부터 0.65초 간격으로 하나씩 떨어져 살짝 튕기며 멈춘다 */
+.cookie:nth-child(1) {
+  animation-name: cookie-first;
+}
+
+.cookie:nth-child(2) {
+  animation-name: cookie-second;
+}
+
+.cookie:nth-child(3) {
+  animation-name: cookie-third;
+}
+
+.cookie:nth-child(4) {
+  animation-name: cookie-fourth;
+}
+
+.cookie:nth-child(5) {
+  animation-name: cookie-fifth;
+}
+
+@keyframes cookie-first {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  5% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  13.333% {
+    opacity: 1;
+    transform: translateY(-60px);
+    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
+  }
+
+  20.833%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cookie-second {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  5% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  24.167% {
+    opacity: 1;
+    transform: translateY(-60px);
+    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
+  }
+
+  31.667%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cookie-third {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  5% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  35% {
+    opacity: 1;
+    transform: translateY(-60px);
+    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
+  }
+
+  42.5%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cookie-fourth {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  5% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  45.833% {
+    opacity: 1;
+    transform: translateY(-60px);
+    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
+  }
+
+  53.333%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cookie-fifth {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  5% {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  56.667% {
+    opacity: 1;
+    transform: translateY(-60px);
+    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
+  }
+
+  64.167%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
