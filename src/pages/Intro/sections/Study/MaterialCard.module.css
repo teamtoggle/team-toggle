@@ -1,0 +1,87 @@
+.card {
+  width: 266px;
+  height: 215.28px;
+  overflow: hidden;
+  border-radius: 11.66px;
+  background: var(--color-card);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 2.92px;
+  padding: 10.2px 11.66px 11.66px;
+  color: var(--color-text-sub);
+  font-size: 9.47px;
+  line-height: 11px;
+}
+
+.content p {
+  margin: 0;
+}
+
+.content img {
+  display: block;
+}
+
+.kind {
+  font-weight: 700;
+}
+
+.youtube {
+  color: #e5352b;
+}
+
+.pdf {
+  color: #e0572e;
+}
+
+.github {
+  color: #24292f;
+}
+
+.title {
+  color: var(--color-text);
+  font-size: 11.66px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.bottom {
+  display: flex;
+  gap: 5.83px;
+  align-items: center;
+  padding-top: 7.29px;
+}
+
+.profile {
+  width: 17.49px;
+  height: 17.49px;
+}
+
+.writer {
+  display: flex;
+  flex: 1;
+  gap: 2.92px;
+  align-items: center;
+}
+
+.paw {
+  width: 10.2px;
+  height: 10.2px;
+}
+
+.count {
+  display: flex;
+  gap: 2.92px;
+  align-items: center;
+}
+
+.count:last-child {
+  width: 20.58px;
+}
+
+.icon {
+  width: 11.66px;
+  height: 11.66px;
+}

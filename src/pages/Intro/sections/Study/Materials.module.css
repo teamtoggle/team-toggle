@@ -1,0 +1,42 @@
+/* 아래쪽 카드는 칸에 잘려 보인다 */
+.box {
+  position: relative;
+  width: 632px;
+  height: 620px;
+  padding: 43px 48px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #ede8fb;
+  white-space: nowrap;
+}
+
+.title {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 42px;
+}
+
+.description {
+  margin: 10px 0 0;
+  color: var(--color-text-sub);
+  font-size: 17px;
+  line-height: 27px;
+}
+
+.column {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 23.72px;
+}
+
+.left {
+  top: 176px;
+  left: 48px;
+}
+
+.right {
+  top: 220px;
+  left: 330px;
+}

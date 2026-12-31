@@ -1,0 +1,134 @@
+.cover {
+  position: relative;
+  height: 123.89px;
+  overflow: hidden;
+  color: var(--color-card);
+}
+
+.cover p {
+  margin: 0;
+}
+
+.cover img {
+  display: block;
+}
+
+.navy {
+  background: linear-gradient(148.16deg, #1b2a4a 14.29%, #3b4fa0 85.71%);
+}
+
+.blue {
+  background: linear-gradient(148.16deg, #0f3b52 14.29%, #1e7fa8 85.71%);
+}
+
+.green {
+  background: linear-gradient(148.16deg, #0e332a 14.29%, #177357 85.71%);
+}
+
+.github {
+  background: #1f2430;
+}
+
+.title {
+  position: absolute;
+  top: 18px;
+  left: 17.49px;
+  font-size: 18.95px;
+  font-weight: 900;
+  line-height: 24px;
+}
+
+.cat {
+  position: absolute;
+  top: 78.71px;
+  left: 182.19px;
+  width: 65.59px;
+}
+
+.octocat {
+  position: absolute;
+  top: 55.39px;
+  left: 171.99px;
+  width: 81.62px;
+}
+
+.info {
+  position: absolute;
+  top: 81.62px;
+  left: 17.49px;
+  display: flex;
+  gap: 7.29px;
+  align-items: center;
+}
+
+.play {
+  width: 42.27px;
+  height: 30.61px;
+}
+
+.pdf {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42.27px;
+  height: 30.61px;
+  border-radius: 8.75px;
+  background: #e0572e;
+  font-size: 11.66px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.length {
+  padding: 1.46px 4.37px;
+  border-radius: 3.64px;
+  background: rgb(0 0 0 / 55%);
+  font-size: 8.75px;
+  font-weight: 700;
+  line-height: 10px;
+}
+
+.contribution {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.logo {
+  position: absolute;
+  top: 17.49px;
+  left: 17.49px;
+  width: 24.78px;
+}
+
+.repository {
+  position: absolute;
+  top: 53.93px;
+  left: 17.49px;
+  font-family: var(--font-code);
+  font-size: 14.58px;
+  font-weight: 700;
+  line-height: 19px;
+}
+
+.language {
+  position: absolute;
+  top: 81.62px;
+  left: 17.49px;
+  display: flex;
+  gap: 4.37px;
+  align-items: center;
+  color: #c6cdd8;
+  font-size: 9.47px;
+  font-weight: 500;
+  line-height: 11px;
+}
+
+.language::before {
+  width: 7.29px;
+  height: 7.29px;
+  border-radius: 50%;
+  background: #e8702e;
+  content: '';
+}

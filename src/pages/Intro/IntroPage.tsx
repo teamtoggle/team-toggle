@@ -1,6 +1,7 @@
 import Hero from './sections/Hero/Hero'
 import Mentors from './sections/Mentors/Mentors'
 import Room from './sections/Room/Room'
+import Study from './sections/Study/Study'
 
 function IntroPage() {
   return (
@@ -8,6 +9,7 @@ function IntroPage() {
       <Hero />
       <Mentors />
       <Room />
+      <Study />
     </main>
   )
 }
