@@ -1,7 +1,10 @@
 import section from '../section.module.css'
 import EventBanner from './EventBanner'
-import { bottomBanners, topBanners } from './eventData'
+import { bottomBanners, topBanners, type Banner } from './eventData'
 import styles from './Events.module.css'
+
+// 끊김 없이 반복되도록 같은 배너를 이어 붙인다. 두 번만 붙이면 넓은 화면에서 오른쪽 끝이 비어 보인다
+const repeat = (banners: Banner[]) => [...banners, ...banners, ...banners]
 
 function Events() {
   return (
@@ -22,13 +25,13 @@ function Events() {
       </div>
       <div aria-hidden="true">
         <div className={`${styles.row} ${styles.top}`}>
-          {topBanners.map((banner) => (
-            <EventBanner banner={banner} key={banner.name} />
+          {repeat(topBanners).map((banner, index) => (
+            <EventBanner banner={banner} key={index} />
           ))}
         </div>
         <div className={`${styles.row} ${styles.bottom}`}>
-          {bottomBanners.map((banner) => (
-            <EventBanner banner={banner} key={banner.name} />
+          {repeat(bottomBanners).map((banner, index) => (
+            <EventBanner banner={banner} key={index} />
           ))}
         </div>
       </div>

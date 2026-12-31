@@ -22,6 +22,8 @@
   position: absolute;
   display: flex;
   gap: 23.96px;
+  animation: move-left 60s linear infinite;
+  will-change: transform;
 }
 
 .top {
@@ -32,4 +34,11 @@
 .bottom {
   top: 440px;
   left: -390px;
+}
+
+/* 배너 4장과 간격을 더한 2540px만큼 움직이면 처음과 같은 모습이 된다 */
+@keyframes move-left {
+  to {
+    transform: translateX(-2540px);
+  }
 }
