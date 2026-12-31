@@ -1,5 +1,11 @@
+import Hero from './sections/Hero/Hero'
+
 function IntroPage() {
-  return <main />
+  return (
+    <main>
+      <Hero />
+    </main>
+  )
 }
 
 export default IntroPage
