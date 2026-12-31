@@ -78,3 +78,52 @@
     left: auto;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .teamTitle {
+    height: 232px;
+  }
+
+  .teamTitle::before {
+    top: 170px;
+    left: calc(50% - 75px);
+    width: 560px;
+    height: 220px;
+  }
+
+  .inner {
+    margin: 0 20px;
+    padding-top: 49px;
+  }
+
+  .title {
+    zoom: 0.72;
+  }
+
+  .titleText {
+    margin-bottom: 4.8px;
+  }
+
+  .description {
+    margin-top: 13px;
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .cat {
+    top: 112px;
+    right: 6px;
+    width: 73px;
+    height: 96px;
+  }
+}
+
+/* 좁은 휴대폰에서 고양이가 설명을 가리지 않게 한다 */
+@media (max-width: 374px) {
+  .cat {
+    top: 136px;
+    width: 54.75px;
+    height: 72px;
+  }
+}

@@ -24,3 +24,16 @@
     margin: 0 42px 0 40px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .teamMembers {
+    padding: 28px 0 56.4px;
+  }
+
+  .list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 0 20px;
+  }
+}

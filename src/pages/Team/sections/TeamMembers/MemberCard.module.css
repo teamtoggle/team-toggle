@@ -88,3 +88,64 @@
     zoom: 0.916;
   }
 }
+
+/* 휴대폰. 프로필, 이름과 역할, 링크를 옆으로 놓는다 */
+@media (max-width: 767px) {
+  .card {
+    display: grid;
+    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-columns: 70px 1fr auto;
+    column-gap: 12px;
+    align-items: center;
+    height: 104px;
+    padding: 0 18px 0 14px;
+    zoom: 1;
+  }
+
+  .member:hover .card {
+    border-color: var(--color-line);
+    transform: none;
+  }
+
+  .profile {
+    grid-row: 1 / -1;
+    zoom: 0.5833;
+  }
+
+  .name {
+    grid-row: 2;
+    grid-column: 2;
+    margin: 0;
+    font-size: 17px;
+    line-height: 26px;
+  }
+
+  .roles {
+    grid-row: 3;
+    grid-column: 2;
+    align-items: flex-start;
+    margin-top: 2px;
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .links {
+    left: 0;
+    grid-row: 1 / -1;
+    grid-column: 3;
+    gap: 10px;
+    margin: 0;
+  }
+}
+
+/* 좁은 휴대폰에서 역할이 들어갈 자리를 넓힌다 */
+@media (max-width: 389px) {
+  .card {
+    column-gap: 8px;
+    padding-right: 12px;
+  }
+
+  .links {
+    gap: 4px;
+  }
+}
