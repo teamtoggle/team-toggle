@@ -125,3 +125,19 @@
   font-weight: 500;
   line-height: 15px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  /* 카드 너비가 달라져도 그림은 가운데에 둔다 */
+  .border .profile {
+    left: calc(50% - 30.4px);
+  }
+
+  .border .border {
+    left: calc(50% - 45.6px);
+  }
+
+  .comment {
+    left: calc(50% - 74.48px);
+  }
+}

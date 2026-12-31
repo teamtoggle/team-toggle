@@ -56,3 +56,10 @@
   width: 12.32px;
   height: 12.32px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .members {
+    display: none;
+  }
+}

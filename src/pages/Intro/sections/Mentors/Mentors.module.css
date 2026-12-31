@@ -75,3 +75,33 @@
     visibility: visible;
   }
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .mentors {
+    height: 850px;
+  }
+
+  .inner {
+    margin: 0 40px;
+  }
+
+  .text {
+    top: 72px;
+  }
+
+  .box {
+    top: 326px;
+    width: 100%;
+    height: 450px;
+  }
+
+  .column {
+    width: calc(50% - 40px);
+  }
+
+  .right {
+    right: 32px;
+    left: auto;
+  }
+}

@@ -132,3 +132,26 @@
   background: #e8702e;
   content: '';
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  /* 카드 너비가 달라져도 그림은 오른쪽에 붙인다 */
+  .title {
+    top: 17.3px;
+  }
+
+  .cat {
+    right: 18.22px;
+    left: auto;
+  }
+
+  .octocat {
+    right: 12.39px;
+    left: auto;
+  }
+
+  .contribution {
+    left: auto;
+    width: auto;
+  }
+}

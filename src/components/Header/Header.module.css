@@ -53,3 +53,16 @@
   background: var(--color-primary);
   color: var(--color-card);
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .inner {
+    margin: 0 40px;
+  }
+
+  .nav {
+    right: 0;
+    left: auto;
+    transform: none;
+  }
+}

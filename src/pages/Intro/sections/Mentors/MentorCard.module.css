@@ -103,3 +103,10 @@
   font-weight: 500;
   line-height: 17px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .card {
+    width: 100%;
+  }
+}

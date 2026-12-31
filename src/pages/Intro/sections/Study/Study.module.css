@@ -9,3 +9,15 @@
   max-width: 1120px;
   margin: 0 auto;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .study {
+    height: 1450px;
+  }
+
+  .inner {
+    flex-direction: column;
+    margin: 0 40px;
+  }
+}

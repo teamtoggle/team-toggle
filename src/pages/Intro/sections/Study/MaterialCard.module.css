@@ -85,3 +85,20 @@
   width: 11.66px;
   height: 11.66px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .card {
+    width: 100%;
+    height: 216.78px;
+    zoom: 1.2;
+  }
+
+  .content {
+    line-height: 11.67px;
+  }
+
+  .title {
+    line-height: 14.17px;
+  }
+}

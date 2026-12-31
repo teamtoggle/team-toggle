@@ -68,3 +68,48 @@
   width: 255.5px;
   height: 336px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .hero {
+    height: 640px;
+  }
+
+  .hillRight {
+    top: 500px;
+    left: calc(50% - 117px);
+    width: 900px;
+    height: 420px;
+  }
+
+  .hillLeft {
+    top: 560px;
+    left: calc(50% - 737px);
+    width: 1000px;
+    height: 340px;
+  }
+
+  .inner {
+    margin: 0 40px;
+  }
+
+  .intro {
+    top: 283px;
+  }
+
+  .title {
+    font-size: 52px;
+  }
+
+  .description {
+    margin-top: 26px;
+  }
+
+  .cat {
+    top: 274px;
+    right: 10px;
+    left: auto;
+    width: 204.4px;
+    height: 268.8px;
+  }
+}

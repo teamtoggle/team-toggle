@@ -9,7 +9,7 @@ const repeat = (banners: Banner[]) => [...banners, ...banners, ...banners]
 function Events() {
   return (
     <section className={styles.events}>
-      <div className={styles.text}>
+      <div className={`${styles.text} ${section.beside}`}>
         <h2 className={section.title}>
           참여하고 싶은 이벤트가
           <br />

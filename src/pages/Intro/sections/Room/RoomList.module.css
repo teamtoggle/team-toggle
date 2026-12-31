@@ -93,3 +93,11 @@
   font-size: 10.56px;
   line-height: 13px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .list {
+    flex: none;
+    width: 200px;
+  }
+}

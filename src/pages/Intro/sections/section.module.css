@@ -29,3 +29,17 @@
   font-size: 17px;
   line-height: 27px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  /* 제목과 설명이 나란히 놓인 구역은 글자를 줄인다 */
+  .beside .title {
+    font-size: 36px;
+    line-height: 49px;
+  }
+
+  .beside .description {
+    font-size: 17px;
+    line-height: 28px;
+  }
+}

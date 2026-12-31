@@ -202,3 +202,46 @@
     transform: translateY(0);
   }
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .shop {
+    height: 848px;
+  }
+
+  .inner {
+    margin: 0 40px;
+  }
+
+  .box {
+    top: 326px;
+    width: 100%;
+    height: 458px;
+  }
+
+  .column {
+    grid-auto-rows: 287.68px;
+    width: calc(50% - 55.22px);
+  }
+
+  .left {
+    top: 48px;
+    left: 45px;
+  }
+
+  .right {
+    right: 45.44px;
+    left: auto;
+  }
+
+  .text {
+    top: 72px;
+    left: 0;
+  }
+
+  .cookies {
+    top: 232px;
+    right: 0;
+    left: auto;
+  }
+}

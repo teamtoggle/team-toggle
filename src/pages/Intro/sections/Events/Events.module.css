@@ -42,3 +42,28 @@
     transform: translateX(-2540px);
   }
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .events {
+    height: 610px;
+  }
+
+  .text {
+    max-width: none;
+    padding: 72px 40px 0;
+  }
+
+  .description {
+    top: 83px;
+    left: max(434px, 100% - 400px);
+  }
+
+  .top {
+    top: 216px;
+  }
+
+  .bottom {
+    top: 392px;
+  }
+}

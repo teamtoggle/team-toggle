@@ -68,3 +68,10 @@
   text-decoration: none;
   white-space: nowrap;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .inner {
+    margin: 0 40px;
+  }
+}

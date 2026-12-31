@@ -39,3 +39,31 @@
   background: var(--color-card);
   white-space: nowrap;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .room {
+    height: 900px;
+  }
+
+  .box {
+    height: 820px;
+    margin: 0 40px;
+  }
+
+  .title {
+    top: 52px;
+    left: 48px;
+  }
+
+  .description {
+    top: 59px;
+    left: calc(100% - 408px);
+  }
+
+  .window {
+    top: 204px;
+    left: 48px;
+    width: calc(100% - 96px);
+  }
+}

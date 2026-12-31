@@ -266,3 +266,17 @@
     display: none;
   }
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .question {
+    top: 206px;
+    right: 234px;
+  }
+
+  .answer {
+    top: 112px;
+    right: 0;
+    left: auto;
+  }
+}

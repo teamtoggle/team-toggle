@@ -64,3 +64,21 @@
   line-height: 27px;
   white-space: pre-line;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .roles {
+    height: 740px;
+  }
+
+  .inner {
+    display: block;
+    margin: 0 40px;
+    padding-top: 72px;
+  }
+
+  .list {
+    width: 100%;
+    margin-top: 25px;
+  }
+}

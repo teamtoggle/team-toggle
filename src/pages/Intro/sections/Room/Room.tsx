@@ -7,7 +7,7 @@ import RoomList from './RoomList'
 function Room() {
   return (
     <section className={styles.room}>
-      <div className={styles.box}>
+      <div className={`${styles.box} ${section.beside}`}>
         <div className={styles.title}>
           <h2 className={section.title}>
             방에서 편하게
