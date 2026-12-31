@@ -37,3 +37,12 @@ body {
   -webkit-font-smoothing: antialiased; /* 맥에서 글자가 피그마보다 굵어 보이지 않게 */
   font-feature-settings: 'locl' 0; /* 띄어쓰기 너비와 쌍점(:) 높이를 피그마에 맞춘다 */
 }
+
+/* 움직임 줄이기를 켠 사람에게는 반복하는 움직임을 멈추고, 다 나온 모습을 보여 준다 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+}

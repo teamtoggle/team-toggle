@@ -16,8 +16,8 @@
   left: calc(50% + 580px);
 }
 
-/* 화면이 좁아 양옆에 빈 공간이 없으면 숨긴다 */
-@media (max-width: 1399px) {
+/* 화면이 좁아 양옆에 빈 공간이 없거나, 움직임을 줄이면 숨긴다 */
+@media (max-width: 1399px), (prefers-reduced-motion: reduce) {
   .footprints {
     display: none;
   }

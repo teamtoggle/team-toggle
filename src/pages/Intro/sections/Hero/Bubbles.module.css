@@ -258,3 +258,11 @@
     scale: 0.85;
   }
 }
+
+/* 움직임을 줄이면 같은 자리에 겹치지 않게 1번 쌍만 보여 준다 */
+@media (prefers-reduced-motion: reduce) {
+  .second,
+  .third {
+    display: none;
+  }
+}
