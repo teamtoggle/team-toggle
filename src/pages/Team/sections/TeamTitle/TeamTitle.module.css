@@ -1,0 +1,63 @@
+.teamTitle {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-line);
+  background: var(--color-primary-light);
+}
+
+/* 뒤쪽 언덕 */
+.teamTitle::before {
+  position: absolute;
+  top: 232px;
+  left: calc(50% + 40px);
+  width: 900px;
+  height: 300px;
+  border-radius: 50%;
+  background: #c9f3de;
+  content: '';
+}
+
+.inner {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-top: 112px;
+  white-space: nowrap;
+}
+
+.title {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  height: 68px;
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 65px;
+}
+
+.titleText {
+  margin-bottom: 2px;
+}
+
+.description {
+  margin: 14px 0 0;
+  color: var(--color-text-sub);
+  font-size: 18px;
+  line-height: 29px;
+}
+
+.name {
+  color: var(--color-text);
+  font-family: var(--font-logo);
+  font-weight: 800;
+}
+
+.cat {
+  position: absolute;
+  top: 64px;
+  left: 940px;
+  width: 146px;
+  height: 192px;
+}
