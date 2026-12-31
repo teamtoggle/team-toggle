@@ -1,0 +1,13 @@
+.teamMembers {
+  padding: 64px 0 80px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(4, 262px);
+  gap: 24px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
