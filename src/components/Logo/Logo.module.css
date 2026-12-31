@@ -1,0 +1,17 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text);
+  font-family: var(--font-logo);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.image {
+  display: block;
+  width: 27.354px;
+  height: 26px;
+}

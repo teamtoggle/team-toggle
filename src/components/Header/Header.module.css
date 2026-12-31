@@ -1,0 +1,55 @@
+.header {
+  height: 80px;
+  border-bottom: 1px solid var(--color-line);
+  background: var(--color-card);
+}
+
+/* 소개 페이지에서는 첫 화면 위에 투명하게 겹친다 */
+.overlay {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  left: 0;
+  border-bottom: 0;
+  background: transparent;
+}
+
+.inner {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.logo {
+  position: absolute;
+  top: 25px;
+  left: 0;
+  display: flex;
+  text-decoration: none;
+}
+
+.nav {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  display: flex;
+  gap: 8px;
+  transform: translateX(-50%);
+}
+
+.link {
+  padding: 9px 16px;
+  border-radius: 12px;
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 23px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.link[aria-current='page'] {
+  background: var(--color-primary);
+  color: var(--color-card);
+}
