@@ -1,0 +1,58 @@
+.members {
+  display: flex;
+  flex-direction: column;
+  gap: 21.12px;
+  width: 193.6px;
+  padding: 17.6px;
+  border-left: 0.88px solid var(--color-line);
+  font-size: 12.32px;
+  line-height: 15px;
+}
+
+.members p {
+  margin: 0;
+}
+
+.members img {
+  display: block;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 8.8px;
+}
+
+.title {
+  font-weight: 700;
+}
+
+.count {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+}
+
+.member {
+  display: flex;
+  gap: 8.8px;
+  align-items: center;
+  font-weight: 500;
+}
+
+.profile {
+  width: 24.64px;
+  height: 24.64px;
+}
+
+.mentor {
+  display: flex;
+  gap: 3.52px;
+  align-items: center;
+}
+
+.paw {
+  width: 12.32px;
+  height: 12.32px;
+}

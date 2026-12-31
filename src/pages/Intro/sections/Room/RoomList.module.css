@@ -1,0 +1,95 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 17.6px;
+  width: 211.2px;
+  padding: 17.6px 10.56px;
+  border-right: 0.88px solid var(--color-line);
+}
+
+.list img {
+  display: block;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 17.6px;
+  padding: 0 7.04px;
+  font-size: 14.08px;
+  font-weight: 700;
+  line-height: 17px;
+}
+
+.plus {
+  width: 17.6px;
+  height: 17.6px;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.76px;
+}
+
+.groupName {
+  margin: 0;
+  padding: 0 0 3.52px 7.04px;
+  color: var(--color-text-sub);
+  font-size: 10.56px;
+  font-weight: 700;
+  line-height: 13px;
+}
+
+.room {
+  display: flex;
+  gap: 7.04px;
+  align-items: center;
+  height: 27.28px;
+  padding: 0 7.04px;
+  border-radius: 7.04px;
+  font-size: 12.32px;
+  font-weight: 700;
+  line-height: 15px;
+}
+
+.selected {
+  background: var(--color-primary-light);
+  color: var(--color-primary-text);
+}
+
+.direct {
+  height: 29.92px;
+}
+
+.catFace {
+  width: 16.72px;
+  height: 16.72px;
+}
+
+.profile {
+  width: 21.12px;
+  height: 21.12px;
+}
+
+.mentor {
+  display: flex;
+  gap: 3.52px;
+  align-items: center;
+}
+
+.paw {
+  width: 12.32px;
+  height: 12.32px;
+}
+
+.unread {
+  margin-left: auto;
+  padding: 0.88px 5.28px;
+  border-radius: 7.92px;
+  background: var(--color-danger);
+  color: var(--color-card);
+  font-size: 10.56px;
+  line-height: 13px;
+}

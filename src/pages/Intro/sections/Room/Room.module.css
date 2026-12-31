@@ -1,0 +1,41 @@
+.room {
+  height: 920px;
+  padding-top: 40px;
+}
+
+.box {
+  position: relative;
+  max-width: 1120px;
+  height: 840px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #e3f0fb;
+}
+
+.title {
+  position: absolute;
+  top: 60px;
+  left: 64px;
+}
+
+.description {
+  position: absolute;
+  top: 68px;
+  left: 596px;
+}
+
+/* 아래쪽은 바탕 칸에 잘려 보인다 */
+.window {
+  position: absolute;
+  top: 224px;
+  left: 64px;
+  display: flex;
+  width: 992.64px;
+  height: 745.36px;
+  overflow: hidden;
+  border: 0.88px solid var(--color-line);
+  border-radius: 14.08px;
+  background: var(--color-card);
+  white-space: nowrap;
+}

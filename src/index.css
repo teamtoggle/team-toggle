@@ -14,6 +14,9 @@
 
   --color-line: #e9ecef;
 
+  --color-danger: #fa5252;
+  --color-progress: #4dabf7;
+
   /* 글꼴 */
   --font-body: 'Noto Sans KR', sans-serif;
   --font-logo: 'Nunito', sans-serif; /* 800 */
