@@ -1,0 +1,260 @@
+.bubble {
+  position: absolute;
+  margin: 0;
+  padding: 14px 20px;
+  background: var(--color-card);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 26px;
+  white-space: nowrap;
+  animation-duration: 20s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.question {
+  top: 212px;
+  right: 254px;
+  border-radius: 20px 20px 4px 20px;
+}
+
+.answer {
+  top: 150px;
+  left: 932px;
+  border-radius: 20px 20px 20px 4px;
+  color: var(--color-primary-text);
+}
+
+.mentor {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+}
+
+.paw {
+  display: block;
+  width: 14.4px;
+  height: 14.4px;
+}
+
+.answerText {
+  margin: 2px 0 0;
+}
+
+.question.first {
+  animation-name: question-first;
+}
+
+/* 18.7초에 나와 다음 바퀴 6초에 사라진다. 처음 열 때는 이미 보인다 */
+@keyframes question-first {
+  0% {
+    opacity: 1;
+    scale: 1;
+  }
+
+  30% {
+    opacity: 1;
+    scale: 1;
+    animation-timing-function: ease-in;
+  }
+
+  31.25% {
+    opacity: 0;
+    scale: 0.85;
+  }
+
+  93.5% {
+    opacity: 0;
+    scale: 0.85;
+    animation-timing-function: ease-out;
+  }
+
+  94.5% {
+    opacity: 1;
+  }
+
+  95.5%,
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+.answer.first {
+  animation-name: answer-first;
+}
+
+/* 19.55초에 나와 다음 바퀴 6초에 사라진다. 처음 열 때는 이미 보인다 */
+@keyframes answer-first {
+  0% {
+    opacity: 1;
+    scale: 1;
+  }
+
+  30% {
+    opacity: 1;
+    scale: 1;
+    animation-timing-function: ease-in;
+  }
+
+  31.25% {
+    opacity: 0;
+    scale: 0.85;
+  }
+
+  97.75% {
+    opacity: 0;
+    scale: 0.85;
+    animation-timing-function: ease-out;
+  }
+
+  98.75% {
+    opacity: 1;
+  }
+
+  99.75%,
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+.question.second {
+  animation-name: question-second;
+}
+
+/* 6.9초에 나와 12.7초에 사라진다 */
+@keyframes question-second {
+  0%,
+  34.5% {
+    opacity: 0;
+    scale: 0.85;
+    animation-timing-function: ease-out;
+  }
+
+  35.5% {
+    opacity: 1;
+  }
+
+  36.5% {
+    scale: 1;
+  }
+
+  63.5% {
+    opacity: 1;
+    scale: 1;
+    animation-timing-function: ease-in;
+  }
+
+  64.75%,
+  100% {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
+
+.answer.second {
+  animation-name: answer-second;
+}
+
+/* 8초에 나와 12.7초에 사라진다 */
+@keyframes answer-second {
+  0%,
+  40% {
+    opacity: 0;
+    scale: 0.85;
+    animation-timing-function: ease-out;
+  }
+
+  41% {
+    opacity: 1;
+  }
+
+  42% {
+    scale: 1;
+  }
+
+  63.5% {
+    opacity: 1;
+    scale: 1;
+    animation-timing-function: ease-in;
+  }
+
+  64.75%,
+  100% {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
+
+.question.third {
+  animation-name: question-third;
+}
+
+/* 13.6초에 나와 18.6초에 사라진다 */
+@keyframes question-third {
+  0%,
+  68% {
+    opacity: 0;
+    scale: 0.85;
+    animation-timing-function: ease-out;
+  }
+
+  69% {
+    opacity: 1;
+  }
+
+  70% {
+    scale: 1;
+  }
+
+  93% {
+    opacity: 1;
+    scale: 1;
+    animation-timing-function: ease-in;
+  }
+
+  94.25%,
+  100% {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
+
+.answer.third {
+  animation-name: answer-third;
+}
+
+/* 14.7초에 나와 18.6초에 사라진다 */
+@keyframes answer-third {
+  0%,
+  73.5% {
+    opacity: 0;
+    scale: 0.85;
+    animation-timing-function: ease-out;
+  }
+
+  74.5% {
+    opacity: 1;
+  }
+
+  75.5% {
+    scale: 1;
+  }
+
+  93% {
+    opacity: 1;
+    scale: 1;
+    animation-timing-function: ease-in;
+  }
+
+  94.25%,
+  100% {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
