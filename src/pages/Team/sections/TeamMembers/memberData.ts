@@ -62,7 +62,10 @@ export const members: Member[] = [
     roles: ['Backend Developer'],
     profile: star,
     border: silver,
-    links: [{ site: 'github', url: 'https://github.com/wjdals0314' }],
+    links: [
+      { site: 'github', url: 'https://github.com/wjdals0314' },
+      { site: 'linkedin', url: 'https://www.linkedin.com/in/정민-홍-58761a408/' },
+    ],
   },
   {
     name: '이유찬',
