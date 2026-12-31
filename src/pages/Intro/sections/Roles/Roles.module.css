@@ -1,0 +1,52 @@
+.roles {
+  height: 600px;
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-top: 60px;
+}
+
+.list {
+  width: 660px;
+  margin: -12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.role {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  height: 153px;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.role:last-child {
+  height: 152px;
+  border-bottom: 0;
+}
+
+.cat {
+  display: block;
+  width: 90px;
+  height: 96px;
+}
+
+.name {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 33px;
+}
+
+.description {
+  margin: 6px 0 2px;
+  color: var(--color-text-sub);
+  font-size: 17px;
+  line-height: 27px;
+  white-space: pre-line;
+}
