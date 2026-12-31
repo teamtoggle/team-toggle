@@ -1,0 +1,68 @@
+.footprints {
+  pointer-events: none;
+}
+
+/* 본문 양옆의 빈 공간에 둔다 */
+.trail {
+  position: absolute;
+  width: 120px;
+}
+
+.left {
+  left: calc(50% - 700px);
+}
+
+.right {
+  left: calc(50% + 580px);
+}
+
+/* 화면이 좁아 양옆에 빈 공간이 없으면 숨긴다 */
+@media (max-width: 1399px) {
+  .footprints {
+    display: none;
+  }
+}
+
+.step {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  animation:
+    footprint-fade 20s infinite backwards,
+    footprint-grow 20s infinite backwards;
+}
+
+/* 0.12초 동안 나타나고, 나온 지 1.7초 뒤부터 0.6초 동안 사라진다 */
+@keyframes footprint-fade {
+  0% {
+    opacity: 0;
+    animation-timing-function: ease-out;
+  }
+
+  0.6% {
+    opacity: 1;
+  }
+
+  8.5% {
+    opacity: 1;
+    animation-timing-function: ease-in-out;
+  }
+
+  11.5%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* 0.2초 동안 살짝 튕기며 커진다 */
+@keyframes footprint-grow {
+  0% {
+    scale: 0.6;
+    animation-timing-function: cubic-bezier(0.45, 1.45, 0.8, 1);
+  }
+
+  1%,
+  100% {
+    scale: 1;
+  }
+}

@@ -1,3 +1,5 @@
+import Footprints from './footprints/Footprints'
+import styles from './IntroPage.module.css'
 import Closing from './sections/Closing/Closing'
 import Events from './sections/Events/Events'
 import Hero from './sections/Hero/Hero'
@@ -9,7 +11,7 @@ import Study from './sections/Study/Study'
 
 function IntroPage() {
   return (
-    <main>
+    <main className={styles.page}>
       <Hero />
       <Mentors />
       <Room />
@@ -18,6 +20,7 @@ function IntroPage() {
       <Shop />
       <Roles />
       <Closing />
+      <Footprints />
     </main>
   )
 }
