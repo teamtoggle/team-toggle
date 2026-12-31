@@ -1,7 +1,10 @@
 import section from '../section.module.css'
 import MentorCard from './MentorCard'
-import { leftMentors, rightMentors } from './mentorData'
+import { leftMentors, rightMentors, type Mentor } from './mentorData'
 import styles from './Mentors.module.css'
+
+// 끊김 없이 반복되도록 같은 카드를 한 번 더 이어 붙인다
+const repeat = (mentors: Mentor[]) => [...mentors, ...mentors]
 
 function Mentors() {
   return (
@@ -23,13 +26,17 @@ function Mentors() {
         </div>
         <div className={styles.box} aria-hidden="true">
           <div className={`${styles.column} ${styles.left}`}>
-            {leftMentors.map((mentor) => (
-              <MentorCard mentor={mentor} key={mentor.name} />
+            {/* 두 번째 바퀴부터 첫 카드 위로 지나가는 카드. 없으면 반복될 때 끊겨 보인다 */}
+            <div className={styles.passed}>
+              <MentorCard mentor={leftMentors[leftMentors.length - 1]} />
+            </div>
+            {repeat(leftMentors).map((mentor, index) => (
+              <MentorCard mentor={mentor} key={index} />
             ))}
           </div>
           <div className={`${styles.column} ${styles.right}`}>
-            {rightMentors.map((mentor) => (
-              <MentorCard mentor={mentor} key={mentor.name} />
+            {repeat(rightMentors).map((mentor, index) => (
+              <MentorCard mentor={mentor} key={index} />
             ))}
           </div>
         </div>

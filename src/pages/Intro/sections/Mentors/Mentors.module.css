@@ -34,14 +34,44 @@
   display: flex;
   flex-direction: column;
   gap: 19.6px;
+  animation: 20s linear infinite;
+  will-change: transform;
 }
 
 .left {
   top: 48px;
   left: 32px;
+  animation-name: move-up;
+}
+
+.passed {
+  position: absolute;
+  bottom: calc(100% + 19.6px);
+  visibility: hidden;
+  animation: show-passed 0s 20s forwards;
 }
 
 .right {
-  top: -84px;
+  top: -720px;
   left: 338px;
+  animation-name: move-down;
+}
+
+/* 카드 3장과 간격을 더한 636px만큼 움직이면 처음과 같은 모습이 된다 */
+@keyframes move-up {
+  to {
+    transform: translateY(-636px);
+  }
+}
+
+@keyframes move-down {
+  to {
+    transform: translateY(636px);
+  }
+}
+
+@keyframes show-passed {
+  to {
+    visibility: visible;
+  }
 }
