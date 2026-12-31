@@ -1,13 +1,24 @@
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
+import process from '../../assets/logo/process.png'
 import Logo from '../Logo/Logo'
 import styles from './Footer.module.css'
 
 function Footer() {
+  const isIntro = useLocation().pathname === '/'
+
   return (
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <div className={styles.about}>
-          <Logo />
+          <div className={styles.logos}>
+            <Logo />
+            {isIntro && (
+              <>
+                <span className={styles.with}>X</span>
+                <img className={styles.process} src={process} alt="PROCESS" />
+              </>
+            )}
+          </div>
           <p className={styles.description}>
             대구소프트웨어마이스터고등학교 창체동아리 PROCESS 관리 플랫폼
           </p>

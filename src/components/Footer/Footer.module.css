@@ -18,6 +18,26 @@
   padding-top: 51px;
 }
 
+.logos {
+  display: flex;
+  align-items: center;
+}
+
+.with {
+  margin-left: 6.65px;
+  font-family: var(--font-logo);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 18px;
+}
+
+.process {
+  display: block;
+  width: 80px;
+  height: 13px;
+  margin-left: 5px;
+}
+
 .description {
   margin: 14px 0 0;
   color: var(--color-text-sub);

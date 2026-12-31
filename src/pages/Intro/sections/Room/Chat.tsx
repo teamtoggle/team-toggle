@@ -32,8 +32,8 @@ function ChatMessage({ message }: { message: Message }) {
               <span className={styles.replyText}>{question.reply}</span>
               {question.isMine && (
                 <>
-                  <span>수정</span>
-                  <span className={styles.remove}>삭제</span>
+                  <span className={styles.action}>수정</span>
+                  <span className={`${styles.action} ${styles.remove}`}>삭제</span>
                 </>
               )}
             </p>

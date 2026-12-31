@@ -62,6 +62,9 @@
 }
 
 .links {
+  position: relative;
+  /* 아이콘 폭의 합이 홀수일 때 왼쪽으로 맞춘다 */
+  left: -0.25px;
   display: flex;
   gap: 13px;
   align-items: center;

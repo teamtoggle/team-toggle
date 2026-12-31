@@ -166,6 +166,10 @@
   font-weight: 700;
 }
 
+.action {
+  width: 22px;
+}
+
 .remove {
   color: var(--color-danger);
 }
