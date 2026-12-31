@@ -7,6 +7,15 @@
   border: 1px solid var(--color-line);
   border-radius: 16px;
   background: var(--color-card);
+  transition:
+    transform 0.2s ease-out,
+    border-color 0.2s ease-out;
+}
+
+/* 카드가 올라가도 마우스가 벗어나지 않도록, 움직이지 않는 바깥 칸을 기준으로 한다 */
+.member:hover .card {
+  border-color: var(--color-primary);
+  transform: translateY(-12px);
 }
 
 .card img {
