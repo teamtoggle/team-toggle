@@ -1,0 +1,35 @@
+.events {
+  position: relative;
+  height: 660px;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+.text {
+  position: relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-top: 80px;
+}
+
+.description {
+  position: absolute;
+  top: 90px;
+  left: 720px;
+}
+
+.row {
+  position: absolute;
+  display: flex;
+  gap: 23.96px;
+}
+
+.top {
+  top: 248px;
+  left: -150px;
+}
+
+.bottom {
+  top: 440px;
+  left: -390px;
+}
