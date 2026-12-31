@@ -39,7 +39,8 @@
 }
 
 .link {
-  padding: 9px 16px;
+  /* 글자가 아래로 치우쳐 보여서 1px 올린다 */
+  padding: 8px 16px 10px;
   border-radius: 12px;
   color: var(--color-text);
   font-size: 15px;
@@ -89,6 +90,6 @@
 /* 아주 좁은 휴대폰에서 로고와 메뉴가 겹치지 않게 한다 */
 @media (max-width: 359px) {
   .link {
-    padding: 9px 10px;
+    padding: 8px 10px 10px;
   }
 }
