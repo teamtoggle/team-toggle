@@ -81,3 +81,10 @@
   width: 22px;
   height: 22px;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .card {
+    zoom: 0.916;
+  }
+}

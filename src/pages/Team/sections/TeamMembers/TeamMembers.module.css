@@ -11,3 +11,16 @@
   padding: 0;
   list-style: none;
 }
+
+/* 아이패드 */
+@media (max-width: 1199px) {
+  .teamMembers {
+    padding: 59px 0 72px;
+  }
+
+  .list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22.99px 16px;
+    margin: 0 42px 0 40px;
+  }
+}
