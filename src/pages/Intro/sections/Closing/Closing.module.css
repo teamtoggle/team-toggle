@@ -1,0 +1,58 @@
+.closing {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  background: var(--color-primary);
+}
+
+/* 뒤쪽 언덕 두 개 */
+.closing::before,
+.closing::after {
+  position: absolute;
+  border-radius: 50%;
+  content: '';
+}
+
+.closing::before {
+  top: 400px;
+  left: calc(50% - 160px);
+  width: 1200px;
+  height: 460px;
+  background: #00b466;
+}
+
+.closing::after {
+  top: 470px;
+  left: calc(50% - 1180px);
+  width: 1400px;
+  height: 400px;
+  background: #00bb6b;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1120px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+.title {
+  position: absolute;
+  top: 208px;
+  left: 0;
+  margin: 0;
+  color: var(--color-card);
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 69px;
+  white-space: nowrap;
+}
+
+.cat {
+  position: absolute;
+  top: 146px;
+  left: 850px;
+  width: 211.7px;
+  height: 278.4px;
+}

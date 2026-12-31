@@ -1,3 +1,4 @@
+import Closing from './sections/Closing/Closing'
 import Events from './sections/Events/Events'
 import Hero from './sections/Hero/Hero'
 import Mentors from './sections/Mentors/Mentors'
@@ -16,6 +17,7 @@ function IntroPage() {
       <Events />
       <Shop />
       <Roles />
+      <Closing />
     </main>
   )
 }
