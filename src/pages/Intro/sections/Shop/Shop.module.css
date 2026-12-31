@@ -1,0 +1,62 @@
+.shop {
+  height: 700px;
+}
+
+.inner {
+  position: relative;
+  max-width: 1120px;
+  height: 100%;
+  margin: 0 auto;
+}
+
+/* 위아래 카드는 칸에 잘려 보인다 */
+.box {
+  position: absolute;
+  top: 80px;
+  left: 0;
+  width: 660px;
+  height: 540px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #fdebe1;
+}
+
+.column {
+  position: absolute;
+  display: grid;
+  grid-auto-rows: 248px;
+  align-items: start;
+}
+
+.left {
+  top: 60px;
+  left: 40px;
+}
+
+.right {
+  top: -60px;
+  left: 342px;
+}
+
+.text {
+  position: absolute;
+  top: 226px;
+  left: 740px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cookies {
+  position: absolute;
+  top: 468px;
+  left: 740px;
+  display: flex;
+  gap: 10px;
+}
+
+.cookie {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
