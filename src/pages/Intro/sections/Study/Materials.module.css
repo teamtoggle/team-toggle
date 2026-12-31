@@ -10,20 +10,6 @@
   white-space: nowrap;
 }
 
-.title {
-  margin: 0;
-  font-size: 30px;
-  font-weight: 700;
-  line-height: 42px;
-}
-
-.description {
-  margin: 10px 0 0;
-  color: var(--color-text-sub);
-  font-size: 17px;
-  line-height: 27px;
-}
-
 .column {
   position: absolute;
   display: flex;

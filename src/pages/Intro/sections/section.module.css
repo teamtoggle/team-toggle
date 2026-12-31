@@ -14,3 +14,18 @@
   line-height: 30px;
   white-space: nowrap;
 }
+
+/* 반쪽 칸에 들어가는 작은 제목과 설명 */
+.smallTitle {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 42px;
+}
+
+.smallDescription {
+  margin: 10px 0 0;
+  color: var(--color-text-sub);
+  font-size: 17px;
+  line-height: 27px;
+}

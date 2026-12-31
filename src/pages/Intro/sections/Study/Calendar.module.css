@@ -1,0 +1,145 @@
+.box {
+  position: relative;
+  width: 464px;
+  height: 620px;
+  padding: 43px 44px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: var(--color-primary-light);
+  white-space: nowrap;
+}
+
+/* 오른쪽과 아래쪽은 칸에 잘려 보인다 */
+.calendar {
+  position: absolute;
+  top: 216px;
+  left: 44px;
+  width: 627.12px;
+  height: 510.12px;
+  padding: 18.72px;
+  border-radius: 12.48px;
+  background: var(--color-card);
+}
+
+.month {
+  display: flex;
+  gap: 6.24px;
+  align-items: center;
+  margin-bottom: 12.48px;
+  font-size: 15.6px;
+  font-weight: 700;
+  line-height: 19px;
+}
+
+.monthName {
+  width: 79px;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26.52px;
+  height: 26.52px;
+  border: 0.78px solid var(--color-line);
+  border-radius: 7.8px;
+}
+
+.arrow img {
+  display: block;
+  width: 12.48px;
+  height: 12.48px;
+}
+
+.arrow .previous {
+  transform: rotate(180deg);
+}
+
+.dates {
+  --cell-width: 84.24px;
+  --cell-height: 81.12px;
+  --weekday-height: 28.08px;
+
+  position: relative;
+  display: grid;
+  grid-template-rows: var(--weekday-height) repeat(5, var(--cell-height));
+  grid-template-columns: repeat(7, var(--cell-width));
+}
+
+.dates::after {
+  position: absolute;
+  inset: 0;
+  border: 0.78px solid var(--color-line);
+  border-radius: 9.36px;
+  content: '';
+}
+
+.weekday {
+  padding-top: 7.8px;
+  color: var(--color-text-sub);
+  font-size: 10.14px;
+  font-weight: 500;
+  line-height: 12px;
+  text-align: center;
+}
+
+.date {
+  position: relative;
+  padding: 7.41px 8.4px;
+  box-shadow:
+    inset 0 0.78px var(--color-line),
+    inset 0.78px 0 var(--color-line);
+  font-size: 10.92px;
+  font-weight: 500;
+  line-height: 13px;
+  text-align: right;
+}
+
+.today {
+  position: absolute;
+  top: 3.9px;
+  right: 4.68px;
+  width: 23.4px;
+  height: 20.28px;
+  border-radius: 7.02px;
+  background: var(--color-primary);
+  color: var(--color-card);
+  font-weight: 700;
+  line-height: 20.28px;
+  text-align: center;
+}
+
+.event {
+  position: absolute;
+  top: calc(
+    var(--weekday-height) + var(--row) * var(--cell-height) + 26.52px + var(--line) * 17.16px
+  );
+  left: calc(var(--column) * var(--cell-width) + 5.46px);
+  display: flex;
+  align-items: center;
+  width: calc(var(--days) * var(--cell-width) - 10.14px);
+  height: 15.6px;
+  border-radius: 3.12px;
+  font-size: 9.36px;
+  font-weight: 500;
+  line-height: 11px;
+}
+
+.long {
+  padding: 0 6.24px;
+  background: var(--color);
+  color: var(--color-card);
+}
+
+.short {
+  gap: 4.68px;
+  padding-left: 0.78px;
+}
+
+.short::before {
+  width: 4.68px;
+  height: 4.68px;
+  border-radius: 50%;
+  background: var(--color);
+  content: '';
+}

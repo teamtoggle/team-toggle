@@ -1,3 +1,4 @@
+import Calendar from './Calendar'
 import Materials from './Materials'
 import styles from './Study.module.css'
 
@@ -6,6 +7,7 @@ function Study() {
     <section className={styles.study}>
       <div className={styles.inner}>
         <Materials />
+        <Calendar />
       </div>
     </section>
   )
