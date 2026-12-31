@@ -49,3 +49,25 @@
     left: auto;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .box {
+    height: 586px;
+    padding: 35px 24px;
+  }
+
+  .column {
+    gap: 26.4px;
+    width: calc(100% - 32px);
+  }
+
+  .left {
+    top: 158px;
+    left: 16px;
+  }
+
+  .right {
+    display: none;
+  }
+}

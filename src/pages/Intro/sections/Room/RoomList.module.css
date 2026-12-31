@@ -101,3 +101,10 @@
     width: 200px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .list {
+    display: none;
+  }
+}

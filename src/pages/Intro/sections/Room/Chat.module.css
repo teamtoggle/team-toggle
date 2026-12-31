@@ -350,3 +350,49 @@
     min-height: 119.64px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .chat {
+    padding-bottom: 20.5px;
+    zoom: 1.14;
+  }
+
+  .about {
+    display: none;
+  }
+
+  .chat .date {
+    margin-top: 17.6px;
+    line-height: 12.3px;
+  }
+
+  .body {
+    min-width: 0;
+  }
+
+  .text,
+  .questionContent {
+    line-height: 18.42px;
+  }
+
+  .questionTitle {
+    white-space: normal;
+    word-break: keep-all;
+  }
+
+  .text {
+    text-wrap: balance;
+  }
+
+  .action {
+    width: 21.05px;
+  }
+}
+
+/* 아주 좁은 휴대폰에서 질문 칸이 넘치지 않게 한다 */
+@media (max-width: 359px) {
+  .chat {
+    zoom: 1;
+  }
+}

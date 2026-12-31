@@ -183,3 +183,34 @@
     padding-top: 0.8px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .box {
+    height: 590px;
+    padding: 35px 24px;
+  }
+
+  /* 오른쪽과 아래쪽은 칸에 잘려 보인다 */
+  .calendar {
+    top: 160px;
+    left: 24px;
+    width: max(627.12px, 100% - 48px);
+    height: 510.12px;
+    padding: 18.72px;
+    border-radius: 12.48px;
+  }
+
+  .month,
+  .dates {
+    zoom: 1;
+  }
+
+  .weekday {
+    padding-top: 7.3px;
+  }
+
+  .date {
+    padding-top: 7.41px;
+  }
+}

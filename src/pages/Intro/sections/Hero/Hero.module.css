@@ -113,3 +113,66 @@
     height: 268.8px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .hero {
+    height: 770px;
+  }
+
+  .hillRight {
+    top: 660px;
+    left: calc(50% - 105px);
+    width: 620px;
+    height: 280px;
+  }
+
+  .hillLeft {
+    top: 700px;
+    left: calc(50% - 435px);
+    width: 640px;
+    height: 240px;
+  }
+
+  .inner {
+    margin: 0 20px;
+  }
+
+  .intro {
+    top: 103px;
+  }
+
+  .title {
+    font-size: 42px;
+  }
+
+  .description {
+    margin-top: 18px;
+    font-size: 17px;
+    line-height: 27px;
+  }
+
+  .logoLine {
+    gap: 6.8px;
+  }
+
+  .logoLine > * {
+    position: relative;
+    top: 2px;
+    zoom: 0.848;
+  }
+
+  .cat {
+    top: 480px;
+    right: 28.4px;
+    width: 191.63px;
+    height: 252px;
+  }
+}
+
+/* 아주 좁은 휴대폰에서 로고가 있는 줄이 잘리지 않게 한다 */
+@media (max-width: 359px) {
+  .description {
+    font-size: 16px;
+  }
+}

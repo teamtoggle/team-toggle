@@ -57,6 +57,11 @@
   animation-name: move-down;
 }
 
+/* 휴대폰에서만 보인다 */
+.single {
+  display: none;
+}
+
 /* 카드 3장과 간격을 더한 636px만큼 움직이면 처음과 같은 모습이 된다 */
 @keyframes move-up {
   to {
@@ -67,6 +72,13 @@
 @keyframes move-down {
   to {
     transform: translateY(636px);
+  }
+}
+
+/* 카드 6장과 간격을 더한 길이 */
+@keyframes move-up-single {
+  to {
+    transform: translateY(-1272px);
   }
 }
 
@@ -103,5 +115,45 @@
   .right {
     right: 32px;
     left: auto;
+  }
+}
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .mentors {
+    height: 774px;
+  }
+
+  .inner {
+    margin: 0 20px;
+  }
+
+  .text {
+    top: 56px;
+    gap: 14px;
+  }
+
+  .box {
+    top: 258px;
+    height: 460px;
+  }
+
+  .left,
+  .right {
+    display: none;
+  }
+
+  .single {
+    top: 24px;
+    left: 16px;
+    display: flex;
+    width: calc(100% - 32px);
+    animation-name: move-up-single;
+    animation-duration: 30s;
+  }
+
+  .passed {
+    width: 100%;
+    animation-delay: 30s;
   }
 }

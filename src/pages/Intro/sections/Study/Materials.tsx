@@ -8,7 +8,8 @@ function Materials() {
     <div className={styles.box}>
       <h2 className={section.smallTitle}>좋은 자료는 같이 봐요</h2>
       <p className={section.smallDescription}>
-        유튜브, 깃허브, PDF를 올리면 좋아요와 댓글이 달려요
+        유튜브, 깃허브, PDF를 올리면 <br className={section.phoneBreak} />
+        좋아요와 댓글이 달려요
       </p>
       <div aria-hidden="true">
         <div className={`${styles.column} ${styles.left}`}>

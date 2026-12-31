@@ -92,3 +92,10 @@
     margin-top: 2px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .card {
+    zoom: 1.1464;
+  }
+}

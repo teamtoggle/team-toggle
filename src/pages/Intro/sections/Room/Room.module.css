@@ -67,3 +67,35 @@
     width: calc(100% - 96px);
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .room {
+    height: auto;
+    padding: 0 0 20px;
+  }
+
+  .box {
+    height: auto;
+    margin: 0 20px;
+    padding: 236px 16px 0;
+  }
+
+  .title {
+    top: 36px;
+    left: 24px;
+  }
+
+  .description {
+    top: 132px;
+    left: 24px;
+  }
+
+  .window {
+    position: static;
+    width: 100%;
+    height: auto;
+    border-width: 1px;
+    border-radius: 16.05px;
+  }
+}

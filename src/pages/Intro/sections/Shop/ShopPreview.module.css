@@ -141,3 +141,10 @@
     left: calc(50% - 74.48px);
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .bigName {
+    top: 23.2px;
+  }
+}

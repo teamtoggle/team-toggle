@@ -43,6 +43,13 @@
   }
 }
 
+/* 휴대폰에서는 배너가 작아져 1905px마다 처음과 같은 모습이 된다 */
+@keyframes move-left-small {
+  to {
+    transform: translateX(-1905px);
+  }
+}
+
 /* 아이패드 */
 @media (max-width: 1199px) {
   .events {
@@ -65,5 +72,36 @@
 
   .bottom {
     top: 392px;
+  }
+}
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .events {
+    height: 532px;
+  }
+
+  .text {
+    padding: 56px 20px 0;
+  }
+
+  .description {
+    position: static;
+    margin-top: 14px;
+  }
+
+  .row {
+    gap: 17.97px;
+    animation-name: move-left-small;
+  }
+
+  .top {
+    top: 232px;
+    left: -60px;
+  }
+
+  .bottom {
+    top: 362px;
+    left: -250px;
   }
 }

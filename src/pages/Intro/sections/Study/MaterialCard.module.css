@@ -102,3 +102,10 @@
     line-height: 14.17px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .card {
+    zoom: 1.1955;
+  }
+}

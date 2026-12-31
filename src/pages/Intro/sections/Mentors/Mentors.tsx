@@ -6,6 +6,9 @@ import styles from './Mentors.module.css'
 // 끊김 없이 반복되도록 같은 카드를 한 번 더 이어 붙인다
 const repeat = (mentors: Mentor[]) => [...mentors, ...mentors]
 
+// 휴대폰에서는 두 줄을 번갈아 섞어 한 줄로 보여 준다
+const singleMentors = leftMentors.flatMap((mentor, index) => [mentor, rightMentors[index]])
+
 function Mentors() {
   return (
     <section className={styles.mentors}>
@@ -36,6 +39,14 @@ function Mentors() {
           </div>
           <div className={`${styles.column} ${styles.right}`}>
             {repeat(rightMentors).map((mentor, index) => (
+              <MentorCard mentor={mentor} key={index} />
+            ))}
+          </div>
+          <div className={`${styles.column} ${styles.single}`}>
+            <div className={styles.passed}>
+              <MentorCard mentor={singleMentors[singleMentors.length - 1]} />
+            </div>
+            {repeat(singleMentors).map((mentor, index) => (
               <MentorCard mentor={mentor} key={index} />
             ))}
           </div>

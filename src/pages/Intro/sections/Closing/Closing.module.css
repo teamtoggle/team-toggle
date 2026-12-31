@@ -95,3 +95,41 @@
     height: 239.42px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .closing {
+    height: 500px;
+  }
+
+  .closing::before {
+    top: 400px;
+    left: calc(50% - 135px);
+    width: 600px;
+    height: 260px;
+  }
+
+  .closing::after {
+    top: 440px;
+    left: calc(50% - 435px);
+    width: 640px;
+    height: 220px;
+  }
+
+  .inner {
+    margin: 0 20px;
+  }
+
+  .title {
+    top: 62px;
+    font-size: 36px;
+    line-height: 48px;
+  }
+
+  .cat {
+    top: 204px;
+    right: 31.85px;
+    width: 186.3px;
+    height: 244.99px;
+  }
+}

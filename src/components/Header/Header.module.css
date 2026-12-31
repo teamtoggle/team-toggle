@@ -66,3 +66,29 @@
     transform: none;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .header {
+    height: 64px;
+  }
+
+  .inner {
+    margin: 0 20px;
+  }
+
+  .logo {
+    top: 17px;
+  }
+
+  .nav {
+    top: 11.5px;
+  }
+}
+
+/* 아주 좁은 휴대폰에서 로고와 메뉴가 겹치지 않게 한다 */
+@media (max-width: 359px) {
+  .link {
+    padding: 9px 10px;
+  }
+}

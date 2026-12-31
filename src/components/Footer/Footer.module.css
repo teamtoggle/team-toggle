@@ -75,3 +75,30 @@
     margin: 0 40px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .footer {
+    height: auto;
+    padding-bottom: 30px;
+  }
+
+  .inner {
+    flex-direction: column;
+    margin: 0 20px;
+  }
+
+  .about {
+    padding-top: 39px;
+  }
+
+  .description {
+    font-size: 12px;
+    line-height: 18px;
+    word-break: keep-all;
+  }
+
+  .nav {
+    padding-top: 28px;
+  }
+}

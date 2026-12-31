@@ -280,3 +280,16 @@
     left: auto;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .question {
+    top: 324px;
+    right: auto;
+    left: 0;
+  }
+
+  .answer {
+    top: 390px;
+  }
+}

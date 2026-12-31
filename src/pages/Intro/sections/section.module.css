@@ -30,6 +30,11 @@
   line-height: 27px;
 }
 
+/* 휴대폰에서만 줄을 바꾼다 */
+.phoneBreak {
+  display: none;
+}
+
 /* 아이패드 */
 @media (max-width: 1199px) {
   /* 제목과 설명이 나란히 놓인 구역은 글자를 줄인다 */
@@ -41,5 +46,35 @@
   .beside .description {
     font-size: 17px;
     line-height: 28px;
+  }
+}
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .title,
+  .beside .title {
+    margin: 0;
+    font-size: 30px;
+    line-height: 41px;
+  }
+
+  .description,
+  .beside .description {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .smallTitle {
+    font-size: 26px;
+    line-height: 36px;
+  }
+
+  .smallDescription {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .phoneBreak {
+    display: inline;
   }
 }

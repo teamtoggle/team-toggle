@@ -245,3 +245,44 @@
     left: auto;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .shop {
+    height: 820px;
+  }
+
+  .inner {
+    margin: 0 20px;
+  }
+
+  .box {
+    top: 330px;
+    height: 450px;
+  }
+
+  .column {
+    grid-auto-rows: 284.3px;
+    width: calc(100% - 32px);
+  }
+
+  .left {
+    top: 20px;
+    left: 16px;
+  }
+
+  .right {
+    display: none;
+  }
+
+  .text {
+    top: 56px;
+    gap: 14px;
+  }
+
+  .cookies {
+    top: 254px;
+    right: auto;
+    left: 0;
+  }
+}

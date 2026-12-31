@@ -82,3 +82,50 @@
     margin-top: 25px;
   }
 }
+
+/* 휴대폰 */
+@media (max-width: 767px) {
+  .roles {
+    height: auto;
+    padding-bottom: 48px;
+  }
+
+  .inner {
+    margin: 0 20px;
+    padding-top: 56px;
+  }
+
+  .list {
+    margin-top: 16px;
+  }
+
+  .role,
+  .role:last-child {
+    gap: 16px;
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .cat {
+    flex: none;
+    width: 70.2px;
+    height: 74.88px;
+  }
+
+  .role:hover .cat,
+  .role:hover .text {
+    transform: none;
+  }
+
+  .name {
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .description {
+    margin-bottom: 0;
+    font-size: 15px;
+    line-height: 24px;
+    word-break: keep-all;
+  }
+}
