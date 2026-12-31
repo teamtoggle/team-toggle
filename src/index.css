@@ -24,6 +24,8 @@
 *::before,
 *::after {
   box-sizing: border-box;
+  /* 웹용 Noto Sans KR의 띄어쓰기(0.28em)를 피그마 글꼴(0.224em)에 맞춘다 */
+  word-spacing: -0.056em;
 }
 
 body {
@@ -31,4 +33,5 @@ body {
   background: var(--color-card);
   color: var(--color-text);
   font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased; /* 맥에서 글자가 피그마보다 굵어 보이지 않게 */
 }
