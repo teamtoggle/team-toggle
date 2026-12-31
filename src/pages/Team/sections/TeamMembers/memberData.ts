@@ -13,7 +13,10 @@ import like from '../../../../assets/profile/like.svg'
 import star from '../../../../assets/profile/star.svg'
 import time from '../../../../assets/profile/time.svg'
 
-export type Site = 'github' | 'velog' | 'linkedin'
+type Link = {
+  site: 'github' | 'velog' | 'linkedin'
+  url: string
+}
 
 export type Member = {
   name: string
@@ -22,7 +25,7 @@ export type Member = {
   profile: string
   /** 프로필 테두리 */
   border: string
-  sites: Site[]
+  links: Link[]
 }
 
 export const members: Member[] = [
@@ -31,48 +34,55 @@ export const members: Member[] = [
     roles: ['Team Leader', 'Fullstack Developer'],
     profile: hello,
     border: toggleCat,
-    sites: ['github', 'velog', 'linkedin'],
+    links: [
+      { site: 'github', url: 'https://github.com/ahin042' },
+      { site: 'velog', url: 'https://velog.io/@axhn/posts' },
+      { site: 'linkedin', url: 'https://www.linkedin.com/in/ahin100422/' },
+    ],
   },
   {
     name: '조준호',
     roles: ['Backend Developer'],
     profile: coffee,
     border: calicoCat,
-    sites: ['github'],
+    links: [{ site: 'github', url: 'https://github.com/6AM8NAB3' }],
   },
   {
     name: '류동우',
     roles: ['Backend Developer'],
     profile: lightning,
     border: angel,
-    sites: ['github', 'linkedin'],
+    links: [
+      { site: 'github', url: 'https://github.com/lyud333' },
+      { site: 'linkedin', url: 'https://www.linkedin.com/in/lyud333' },
+    ],
   },
   {
     name: '홍정민',
     roles: ['Backend Developer'],
     profile: star,
     border: silver,
-    sites: ['github'],
+    links: [{ site: 'github', url: 'https://github.com/wjdals0314' }],
   },
   {
     name: '이유찬',
     roles: ['Frontend Developer', 'App Developer'],
     profile: time,
     border: siameseCat,
-    sites: ['github'],
+    links: [{ site: 'github', url: 'https://github.com/b0kuyaba' }],
   },
   {
     name: '구경모',
     roles: ['Frontend Developer'],
     profile: folder,
     border: cowCat,
-    sites: ['github'],
+    links: [{ site: 'github', url: 'https://github.com/gkm100108' }],
   },
   {
     name: '이하랑',
     roles: ['Frontend Developer'],
     profile: like,
     border: mackerelCat,
-    sites: ['github'],
+    links: [{ site: 'github', url: 'https://github.com/lhr0920' }],
   },
 ]
