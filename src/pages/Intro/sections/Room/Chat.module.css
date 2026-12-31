@@ -68,7 +68,10 @@
 .message {
   display: flex;
   gap: 10.56px;
-  animation: 20s linear infinite;
+  /* animation 한 줄로 이름 없이 쓰면 빌드할 때 none으로 바뀌어 움직이지 않는다 */
+  animation-duration: 20s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
 }
 
 .profile {

@@ -34,7 +34,10 @@
   display: flex;
   flex-direction: column;
   gap: 19.6px;
-  animation: 20s linear infinite;
+  /* animation 한 줄로 이름 없이 쓰면 빌드할 때 none으로 바뀌어 움직이지 않는다 */
+  animation-duration: 20s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
   will-change: transform;
 }
 
@@ -48,6 +51,7 @@
   position: absolute;
   bottom: calc(100% + 19.6px);
   visibility: hidden;
+  width: 100%;
   animation: show-passed 0s 20s forwards;
 }
 
@@ -153,7 +157,6 @@
   }
 
   .passed {
-    width: 100%;
     animation-delay: 30s;
   }
 }

@@ -59,7 +59,10 @@
   display: block;
   width: 48px;
   height: 48px;
-  animation: 6s step-end infinite;
+  /* animation 한 줄로 이름 없이 쓰면 빌드할 때 none으로 바뀌어 움직이지 않는다 */
+  animation-duration: 6s;
+  animation-timing-function: step-end;
+  animation-iteration-count: infinite;
 }
 
 /* 0.3초에 5개가 모두 사라지고, 0.8초부터 0.65초 간격으로 하나씩 떨어져 살짝 튕기며 멈춘다 */
