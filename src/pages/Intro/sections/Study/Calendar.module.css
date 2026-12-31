@@ -123,6 +123,7 @@
   font-size: 9.36px;
   font-weight: 500;
   line-height: 11px;
+  animation: 20s ease-out infinite;
 }
 
 .long {

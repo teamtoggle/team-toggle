@@ -13,6 +13,19 @@ const cells = Array.from({ length: 35 }, (_, index) =>
   index >= 1 && index <= LAST_DATE ? index : null,
 )
 
+// 일정이 나오는 움직임. 한 바퀴가 20초라서 1%가 0.2초다
+// 0.1초부터 0.45초까지 모두 같이 사라지고, 0.8초부터 날짜 순서대로 0.2초씩 늦게 올라오며 나온다
+const keyframes = events
+  .map(
+    (_, index) => `@keyframes calendar-event-${index} {
+      0.5% { opacity: 1; transform: none; }
+      2.25% { opacity: 0; transform: none; }
+      2.26%, ${4 + index}% { opacity: 0; transform: translateY(8px); }
+      ${5.75 + index}% { opacity: 1; transform: none; }
+    }`,
+  )
+  .join('\n')
+
 function getPosition({ color, date, days = 1, line }: CalendarEvent) {
   return {
     '--color': color,
@@ -32,6 +45,7 @@ function Calendar() {
         <br />
         누구에게 보일지도 정해요
       </p>
+      <style>{keyframes}</style>
       <div className={styles.calendar} aria-hidden="true">
         <div className={styles.month}>
           <span className={styles.arrow}>
@@ -53,10 +67,10 @@ function Calendar() {
               {date === TODAY ? <span className={styles.today}>{date}</span> : date}
             </span>
           ))}
-          {events.map((event) => (
+          {events.map((event, index) => (
             <span
               className={`${styles.event} ${event.days ? styles.long : styles.short}`}
-              style={getPosition(event)}
+              style={{ ...getPosition(event), animationName: `calendar-event-${index}` }}
               key={`${event.date}-${event.line}`}
             >
               {event.name}
