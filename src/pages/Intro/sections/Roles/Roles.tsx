@@ -35,7 +35,7 @@ function Roles() {
           {roles.map(({ name, cat, description }) => (
             <li className={styles.role} key={name}>
               <img className={styles.cat} src={cat} alt="" />
-              <div>
+              <div className={styles.text}>
                 <h3 className={styles.name}>{name}</h3>
                 <p className={styles.description}>{description}</p>
               </div>
