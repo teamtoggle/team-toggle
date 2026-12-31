@@ -1,0 +1,105 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12.8px;
+  width: 289.6px;
+  height: 192.4px;
+  padding: 19.2px;
+  border-radius: 12.8px;
+  background: var(--color-card);
+  white-space: nowrap;
+}
+
+.top {
+  display: flex;
+  gap: 9.6px;
+  align-items: center;
+}
+
+.profile {
+  display: block;
+  width: 41.6px;
+  height: 41.6px;
+}
+
+.name {
+  display: flex;
+  gap: 3.2px;
+  align-items: center;
+  margin: 0;
+  font-size: 14.4px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+.paw {
+  display: block;
+  width: 14.4px;
+  height: 14.4px;
+}
+
+.field {
+  margin: 0;
+  color: var(--color-text-sub);
+  font-size: 10.4px;
+  line-height: 16px;
+}
+
+.seats {
+  margin: 0 0 0 auto;
+  color: var(--color-primary-text);
+  font-size: 10.4px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.closed {
+  color: var(--color-text-muted);
+}
+
+.tools {
+  display: flex;
+  gap: 4.8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tool {
+  display: flex;
+  gap: 4.8px;
+  align-items: center;
+  height: 22.4px;
+  padding: 0 8px 0 4.8px;
+  border: 0.8px solid var(--color-line);
+  border-radius: 4.8px;
+  color: var(--color-text-sub);
+  font-size: 9.6px;
+  font-weight: 500;
+  line-height: 14px;
+}
+
+.toolIcon {
+  display: block;
+  width: 14.4px;
+  height: 14.4px;
+}
+
+.introduction {
+  margin: 0;
+  color: var(--color-text-sub);
+  font-size: 11.2px;
+  line-height: 17px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 34.6px;
+  border: 0.8px solid var(--color-line);
+  border-radius: 9.6px;
+  font-size: 11.2px;
+  font-weight: 500;
+  line-height: 17px;
+}

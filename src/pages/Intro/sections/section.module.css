@@ -1,0 +1,16 @@
+/* 소개 페이지 구역들이 같이 쓰는 제목과 설명. 1px 여백은 피그마 글자 위치에 맞춘 값 */
+.title {
+  margin: -1px 0 1px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 54px;
+  white-space: nowrap;
+}
+
+.description {
+  margin: -1px 0 1px;
+  color: var(--color-text-sub);
+  font-size: 18px;
+  line-height: 30px;
+  white-space: nowrap;
+}
